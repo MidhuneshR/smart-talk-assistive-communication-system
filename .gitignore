@@ -1,0 +1,41 @@
+# Arduino IDE build files
+build/
+*~
+*.d
+*.o
+*.elf
+*.hex
+*.bin
+*.eep
+*.lst
+*.map
+
+# Arduino CLI build files
+bin/
+lib/
+obj/
+
+# Operating System specific files
+Thumbs.db
+.DS_Store
+
+# Local IDE folders
+.vscode/
+.idea/
+*.suo
+*.user
+*.workspace
+*.sublime-project
+*.sublime-workspace
+
+# Python temp files (used during extraction)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Raw local PDF files in root
+/*.pdf
+
+
